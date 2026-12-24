@@ -41,5 +41,5 @@ jobs:
 
       - name: Build and push Docker image
         run: |
-          docker build -t registry.yandexcloud.net/${{ vars.REGISTRY_ID }}/hello-golang:${{ github.ref_name }} .
-          docker push registry.yandexcloud.net/${{ vars.REGISTRY_ID }}/hello-golang:${{ github.ref_name }}
+          docker build -t registry.yandexcloud.net/${{ vars.REGISTRY_ID }}/sprint-11:${{ github.ref_name }} .
+          docker push registry.yandexcloud.net/${{ vars.REGISTRY_ID }}/sprint-11:${{ github.ref_name }}
