@@ -1,7 +1,7 @@
 # Go с нуля - 11 Спринт - Итоговое задание
 
 
-### Опубликованый образ - registry.yandexcloud.net/cn1ifh7sokttd3jirorp/sprint-11:v1
+### Опубликованый образ - registry.yandexcloud.net/cn1ifh7sokttd3jirorp/sprint-11:v2.1.0
 
 Начальный код для выполнения итогового задания 11 спринта курса "Разработчик Go с нуля".
 
